@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.local
+
+# MCP configuration (contains local paths)
+.mcp.json
+
+# Workspace - generated analysis data
+workspace/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node.js (if applicable)
+node_modules/
+npm-debug.log*
+
+# Python (if applicable)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
